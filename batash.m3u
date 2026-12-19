@@ -130,8 +130,6 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_720/index.m3u8
 
 
 
-
-
 #EXTINF:-1 tvg-name="BTV Chottogram" tvg-logo="https://i.postimg.cc/VNJ90KyZ/20260913-101041.png" group-title="🌍AKASH🌍",BTV Chottogram
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
 #EXTINF:-1 tvg-name="Somoy Tv" tvg-logo="https://i.postimg.cc/Qxn4JFNV/20250529-071147.png" group-title="🌍AKASH🌍",Somoy Tv
@@ -215,25 +213,21 @@ https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
 #EXTINF:-1 tvg-name="Jalsha Movies SD" tvg-logo="https://i.postimg.cc/G3gmTZRs/20260204-142159.png" group-title="🌍AKASH🌍",Jalsha Movies SD
 https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8
 #EXTINF:-1 tvg-name="Jalsha Movies HD" tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="🌍AKASH🌍",Jalsha Movies HD
-http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
+https://bdix.ottking.top:8082/Jalsha_movies/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Zee Bangla Cinema" tvg-logo="https://i.postimg.cc/Zq0JDBpg/20250529-110358.png" group-title="🌍AKASH🌍",Zee Bangla Cinema
-http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
+https://bdix.ottking.top:8082/Zee-Bangla-Cinema/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="🌍AKASH🌍",Colors Bangla Cinema
-http://103.135.253.32:8080/COLORS-BANGLA-CINEMA/index.m3u8
+https://bdix.ottking.top:8082/COLORS-BANGLA-CINEMA/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Colors" tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="🌍AKASH🌍",Colors
-http://103.135.253.32:8080/Color-HD/index.m3u8
+https://bdix.ottking.top:8082/COLORS-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.postimg.cc/HLvX9R1x/colors-cineplex-hd.png" group-title="🌍AKASH🌍",Colors Cineplex
-http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8
-
+https://bdix.ottking.top:8082/COLORS-CINEPLEX-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://i.postimg.cc/0yDQ0JGC/20250529-131726.png" group-title="🌍AKASH🌍",Sony Television HD
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009246
+https://bdix.ottking.top:8082/sonyentertainmnt_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="🌍AKASH🌍",Sony Max
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009249
+https://bdix.ottking.top:8082/Sony-Max-1/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Max HD" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="🌍AKASH🌍",Sony Max HD
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009247
+https://bdix.ottking.top:8082/sony_max_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Max 1" tvg-logo="https://i.postimg.cc/251DGH5w/20260930-231736.png" group-title="🌍AKASH🌍",Sony Max 1
 http://live.balajibroadband.com:3500/live/3418.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.postimg.cc/KYbYqvJh/20250529-132238.png" group-title="🌍AKASH🌍",Sony Max 2
@@ -264,10 +258,9 @@ https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 #EXTINF:-1 tvg-name="Gold Mines Bollywood" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="🌍AKASH🌍",Gold Mines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 #EXTINF:-1 tvg-name="Durunto" tvg-logo="https://i.postimg.cc/s2WM2BPR/20251127-095726.png" group-title="🌍AKASH🌍",Durunto
-http://103.135.253.32:8080/DORONTU-TV/index.m3u8
+https://bdix.ottking.top:8082/Duronto-TV/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Nick Bangla" tvg-logo="https://i.postimg.cc/4dQCpzTm/20250630-050342.png" group-title="🌍AKASH🌍",Nick Bangla
-http://103.135.253.32:8080/NICK/index.m3u8
-
+https://bdix.ottking.top:8082/Nick-Bangla/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://i.postimg.cc/pdddb1bs/20250529-120025.png" group-title="🌍AKASH🌍",Sangeet Bangla
 https://cdn.pishow.tv/ott/live/1143/master.m3u8
 #EXTINF:-1 tvg-name="Mon TV" tvg-logo="https://i.postimg.cc/7ZGrsyS2/20260913-093200.png" group-title="🌍AKASH🌍",Mon TV
@@ -285,25 +278,29 @@ https://drk6xq0vhn.gpcdn.net/live/b4u_music_abr/index.m3u8
 #EXTINF:-1 tvg-name="Bojopuri" tvg-logo="https://i.postimg.cc/VLG87B0t/20250630-045918.png" group-title="🌍AKASH🌍",Bojopuri
 https://cdn.pishow.tv/ott/live/1229/master.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://i.postimg.cc/qR885pSD/20251002-231959.png" group-title="🌍AKASH🌍",Animal Planet HD
-https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd/index.m3u8
+https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Discovery HD" tvg-logo="https://i.postimg.cc/k4xxp7zh/20251002-232031.png" group-title="🌍AKASH🌍",Discovery HD
-http://103.135.253.32:8080/DISCOVERY/index.m3u8
+https://bdix.ottking.top:8082/discovery-bangla/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="National Geo HD" tvg-logo="https://i.postimg.cc/Zn4KK0kW/20251031-210443.png" group-title="🌍AKASH🌍",National Geo HD
-http://103.135.253.32:8080/NATGEO-HD/index.m3u8
+https://bdix.ottking.top:8082/NATGEO-WILD-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-name="National Geo HD" tvg-logo="https://i.postimg.cc/Zn4KK0kW/20251031-210443.png" group-title="🌍AKASH🌍",National
+https://bdix.ottking.top:8082/NATGEO-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Love Natural 4k" tvg-logo="https://i.postimg.cc/XYG6H09y/20260913-093002.png" group-title="🌍AKASH🌍",Love Natural 4k
 http://27.124.71.27/Love_Nature/index.m3u8
 #EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://i.postimg.cc/VL5yTtwr/20250707-141739.png" group-title="🌍AKASH🌍",T Sports HD
 https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8
 #EXTINF:-1 tvg-name="A Sports HD" tvg-logo="https://i.postimg.cc/ZqbZdnHq/20251002-225834.png" group-title="🌍AKASH🌍",A Sports HD
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
+
 #EXTINF:-1 tvg-name="Willow Sports HD" tvg-logo="https://i.postimg.cc/qgfrNjFH/20250529-123654.png" group-title="🌍AKASH🌍",Willow Sports HD
-http://103.135.253.32:8080/WILLOW-SPORTS/index.m3u8
+https://bdix.ottking.top:8082/Willow-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://i.postimg.cc/fWV00yP8/20250529-123315.png" group-title="🌍AKASH🌍",Ten Cricket
-https://drk6xq0vhn.gpcdn.net/live/ten_cricket_hd_abr/index.m3u8
+https://bdix.ottking.top:8082/Ten-Cricket/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://i.postimg.cc/N0sYHFDj/20251002-230032.png" group-title="🌍AKASH🌍",Star Sports 1
 https://bdix.ottking.top:8082/STAR-SPORTS-1-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="🌍AKASH🌍",Star Sports 2
 https://bdix.ottking.top:8082/STAR-SPORTS-2-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="1389" group-title="🌍AKASH🌍" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-31405-jm2isen4-v1/imageContent-31405-jm2isen4-m1.png",Star Sports 3
+http://103.205.132.29:8081/Star-sports-3/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="🌍AKASH🌍",Sony Ten 1
 https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 2" tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="🌍AKASH🌍",Sony Ten 2
@@ -311,15 +308,6 @@ https://bdix.ottking.top:8082/sony_sports_2_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 3" tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="🌍AKASH🌍",Sony Ten 3
 https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 5" tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="🌍AKASH🌍",Sony Ten 5
-https://bdix.ottking.top:8082/SONY-SPORTS-5/video.m3u8?token=ottking_247_7
-
-
-
-
-
-
-
-
 
 
 
