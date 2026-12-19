@@ -56,8 +56,6 @@ https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 #EXTHTTP:{"cookie":"Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"}
 https://7lsc33jopp.gpcdn.net/bpk-tv/1720/output/index.m3u8
 
-
-
 #EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://i.postimg.cc/nLmPznJr/20250529-071852.png" group-title="🌍AKASH🌍",Channel 24
 https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
 #EXTINF:-1 tvg-name="Ekattor HD" tvg-logo="https://i.postimg.cc/D0xCDZqj/20250529-071258.png" group-title="🌍AKASH🌍",Ekattor HD
@@ -96,7 +94,8 @@ https://drk6xq0vhn.gpcdn.net/hls/cn_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="Sony YAY" tvg-logo="https://i.postimg.cc/wBbj6c9g/20250529-115914.png" group-title="🌍AKASH🌍",Sony YAY
 https://bdix.ottking.top:8082/Sony-YAY/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Maasranga" tvg-logo="https://i.postimg.cc/WbnjN67C/20250529-104926.png" group-title="🌍AKASH🌍",Maasranga
-
+#https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
+https://mtv.sunplex.live/MAASRANGA/index.m3u8
 #EXTINF:-1 tvg-name="SRK" tvg-logo="https://i.postimg.cc/6QCJKLj9/20260913-092122.png" group-title="🌍AKASH🌍",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Jonmo Bhumi" tvg-logo="https://i.postimg.cc/ncryrtRC/20260913-092606.png" group-title="🌍AKASH🌍",Jonmo Bhumi
@@ -112,7 +111,7 @@ https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 #EXTINF:-1 tvg-name="Channel 1 HD" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png" group-title="🌍AKASH🌍",Channel 1 HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="Global TV" tvg-logo="https://i.postimg.cc/SRL4zWbX/20250529-105303.png" group-title="🌍AKASH🌍",Global TV
-http://116.204.149.16/globaltv/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_720/index.m3u8
 #EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://i.postimg.cc/g06jByt1/entertv.jpg" group-title="🌍AKASH🌍",Enter TV
 https://live1.entertv.com.bd/entertv/index.m3u8
 #EXTINF:-1 tvg-name="Movie Bangla" tvg-logo="https://i.postimg.cc/wBN1BtXk/20251127-095813.png" group-title="🌍AKASH🌍",Movie Bangla
