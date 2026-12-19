@@ -149,21 +149,19 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bollywood_720/index.m3u8
 #EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://i.postimg.cc/nhDsSWxB/20250529-133753.png" group-title="🌍AKASH🌍",Zee Cinema HD
 https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_720/index.m3u8
 
-
-
 #EXTINF:-1 tvg-name="BTV Chottogram" tvg-logo="https://i.postimg.cc/VNJ90KyZ/20260913-101041.png" group-title="🌍AKASH🌍",BTV Chottogram
-https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 #EXTINF:-1 tvg-name="Somoy Tv" tvg-logo="https://i.postimg.cc/Qxn4JFNV/20250529-071147.png" group-title="🌍AKASH🌍",Somoy Tv
-https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 #EXTINF:-1 tvg-name="Jamuna" tvg-logo="https://i.postimg.cc/L4D0hyrt/P-071035.png" group-title="🌍AKASH🌍",Jamuna
-https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-
+#https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 #EXTINF:-1 tvg-name="DBC News" tvg-logo="https://i.postimg.cc/nzvgdpRg/20250529-102312.png" group-title="🌍AKASH🌍",DBC News
-https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+https://bdix.ottking.top:8082/DBC-NEWS/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="SA TV" tvg-logo="https://i.postimg.cc/CLvtrv7h/20250529-073029.png" group-title="🌍AKASH🌍",SA TV
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+
 #EXTINF:-1 tvg-name="News 24" tvg-logo="https://i.postimg.cc/K8jXZXj3/20250529-103008.png" group-title="🌍AKASH🌍",News 24
-https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
+
 #EXTINF:-1 tvg-name="ATN News" tvg-logo="https://i.postimg.cc/4NBkk4fT/20250529-102724.png" group-title="🌍AKASH🌍",ATN News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
 #EXTINF:-1 tvg-name="N TV" tvg-logo="https://i.postimg.cc/kgzHqBLL/20250529-072107.png" group-title="🌍AKASH🌍",N TV
@@ -184,20 +182,19 @@ https://tvsen6.aynaott.com/channel52/index.m3u8
 #EXTINF:-1 tvg-name="G TV" tvg-logo="https://i.postimg.cc/jjKGfnW8/20250704-201040.png" group-title="🌍AKASH🌍",G TV
 http://103.135.253.32:8080/Gazi-TV/index.m3u8
 #EXTINF:-1 tvg-name="Nagorik" tvg-logo="https://i.postimg.cc/8zQ0DYBH/20250720-201346.png" group-title="🌍AKASH🌍",Nagorik
-https://box.bbaria.net:8083/Nagorik_TV/index.m3u8
+https://bdix.ottking.top:8082/NAGORIK-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Asian" tvg-logo="https://i.postimg.cc/PqvBwmmt/20250529-102106.png" group-title="🌍AKASH🌍",Asian
 https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
 #EXTINF:-1 tvg-name="Channel 9" tvg-logo="https://i.postimg.cc/pVq6vZYV/20250729-030034.png" group-title="🌍AKASH🌍",Channel 9
-https://box.bbaria.net:8083/Channel9/index.m3u8
-
+https://bdix.ottking.top:8082/CHANNEL-9/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://i.postimg.cc/FHBMzPkW/20250529-102502.png" group-title="🌍AKASH🌍",ATN Bangla
 https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
 #EXTINF:-1 tvg-name="R TV" tvg-logo="https://i.postimg.cc/8kmxMkrr/20250529-101852.png" group-title="🌍AKASH🌍",R TV
-https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
+https://bdix.ottking.top:8082/RTV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Ekushe TV" tvg-logo="https://i.postimg.cc/L6R2F0jj/20250529-105209.png" group-title="🌍AKASH🌍",Ekushe TV
-https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
+https://bdix.ottking.top:8082/Ekushey-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Nexus TV" tvg-logo="https://i.postimg.cc/XvZ0gM06/20250529-104547.png" group-title="🌍AKASH🌍",Nexus TV
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+https://bdix.ottking.top:8082/Nexus-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://i.postimg.cc/sggzvQ6X/20250529-105045.png" group-title="🌍AKASH🌍",Ekhon TV
 https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
 
@@ -210,7 +207,7 @@ https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
 #EXTINF:-1 tvg-name="Ananda Tv" tvg-logo="https://i.postimg.cc/yYV4b3zP/20250529-103431.png" group-title="🌍AKASH🌍",Ananda Tv
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-name="My Tv" tvg-logo="https://i.postimg.cc/HxGF4V2b/20250529-103226.png" group-title="🌍AKASH🌍",My Tv
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+https://bdix.ottking.top:8082/My-TV/video.m3u8?token=ottking_247_7
 
 #EXTINF:-1 tvg-name="Channel S" tvg-logo="https://i.postimg.cc/nV38nLkH/20260913-092507.png" group-title="🌍AKASH🌍",Channel S
 https://box.bbaria.net:8083/ChannelS/video.m3u8
@@ -227,8 +224,7 @@ http://103.135.253.32:8080/COLORS-BANGLA-HD/index.m3u8
 #EXTINF:-1 tvg-name="Enter 10 Bangla" tvg-logo="https://i.postimg.cc/LX122cy3/20250529-111624.png" group-title="🌍AKASH🌍",Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://i.postimg.cc/ZqgJkbLq/20250529-111438.png" group-title="🌍AKASH🌍",Sony Aath
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009255
+https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Akash 8" tvg-logo="https://i.postimg.cc/PJ5V7VsN/20250711-062758.png" group-title="🌍AKASH🌍",Akash 8
 https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
 #EXTINF:-1 tvg-name="Jalsha Movies SD" tvg-logo="https://i.postimg.cc/G3gmTZRs/20260204-142159.png" group-title="🌍AKASH🌍",Jalsha Movies SD
