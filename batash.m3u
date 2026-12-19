@@ -96,6 +96,7 @@ https://bdix.ottking.top:8082/Sony-YAY/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Maasranga" tvg-logo="https://i.postimg.cc/WbnjN67C/20250529-104926.png" group-title="🌍AKASH🌍",Maasranga
 #https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
+https://bdix.ottking.top:8082/Maasranga-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="SRK" tvg-logo="https://i.postimg.cc/6QCJKLj9/20260913-092122.png" group-title="🌍AKASH🌍",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Jonmo Bhumi" tvg-logo="https://i.postimg.cc/ncryrtRC/20260913-092606.png" group-title="🌍AKASH🌍",Jonmo Bhumi
@@ -300,21 +301,17 @@ http://103.135.253.32:8080/WILLOW-SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://i.postimg.cc/fWV00yP8/20250529-123315.png" group-title="🌍AKASH🌍",Ten Cricket
 https://drk6xq0vhn.gpcdn.net/live/ten_cricket_hd_abr/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://i.postimg.cc/N0sYHFDj/20251002-230032.png" group-title="🌍AKASH🌍",Star Sports 1
-http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8
+https://bdix.ottking.top:8082/STAR-SPORTS-1-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="🌍AKASH🌍",Star Sports 2
-https://tvsen7.aynaott.com/ssport2hd/index.m3u8
+https://bdix.ottking.top:8082/STAR-SPORTS-2-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="🌍AKASH🌍",Sony Ten 1
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009276
+https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 2" tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="🌍AKASH🌍",Sony Ten 2
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009277
+https://bdix.ottking.top:8082/sony_sports_2_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 3" tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="🌍AKASH🌍",Sony Ten 3
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009278
+https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 5" tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="🌍AKASH🌍",Sony Ten 5
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009275
+https://bdix.ottking.top:8082/SONY-SPORTS-5/video.m3u8?token=ottking_247_7
 
 
 
