@@ -294,6 +294,26 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 https://drk6xq0vhn.gpcdn.net/live/b4u_music_abr/index.m3u8
 #EXTINF:-1 tvg-name="Bojopuri" tvg-logo="https://i.postimg.cc/VLG87B0t/20250630-045918.png" group-title="🌍AKASH🌍",Bojopuri
 https://cdn.pishow.tv/ott/live/1229/master.m3u8
+
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India
+https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD
+https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD
+https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="discovery_science" tvg-name="Discovery Science" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png",Discovery Science
+https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="animal_planet_hd" tvg-name="Animal Planet HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png",Animal Planet HD
+https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="discovery_sd" tvg-name="Discovery SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",Discovery SD
+https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="animal_planet_sd" tvg-name="Animal Planet SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",Animal Planet SD
+https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="arirang_world" tvg-name="Arirang World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",Arirang World
+https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8
+
+#EXTINF:-1 group-title="🌍AKASH🌍" tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD
+https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://i.postimg.cc/qR885pSD/20251002-231959.png" group-title="🌍AKASH🌍",Animal Planet HD
 https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Discovery HD" tvg-logo="https://i.postimg.cc/k4xxp7zh/20251002-232031.png" group-title="🌍AKASH🌍",Discovery HD
@@ -321,11 +341,11 @@ http://103.205.132.29:8081/Star-sports-3/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="🌍AKASH🌍",Sony Ten 1
 https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 2" tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="🌍AKASH🌍",Sony Ten 2
-https://bdix.ottking.top:8082/sony_sports_2_hd/video.m3u8?token=ottking_247_7
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 #EXTINF:-1 tvg-name="Sony Ten 3" tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="🌍AKASH🌍",Sony Ten 3
 https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-name="Sony Ten 5" tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="🌍AKASH🌍",Sony Ten 5
-
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 
 
