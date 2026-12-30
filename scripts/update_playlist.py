@@ -2,43 +2,84 @@
 import os
 import re
 import requests
+from urllib.parse import urljoin, urlparse, parse_qs
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 BASE_URL = "https://www.jagobd.com"
+PLAYLIST_FILE = "try.m3u"
+
+GROUP_TITLE = "👑JAGOBD👑"
 
 CATEGORIES = [
     "https://www.jagobd.com/category/bangla-channel",
     "https://www.jagobd.com/category/islamic",
 ]
 
-PLAYLIST_FILE = "try.m3u"
-GROUP_TITLE = "👑JAGOBD👑"
-
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                   "AppleWebKit/537.36 Chrome/131.0 Safari/537.36"
 }
 
+session = requests.Session()
+session.headers.update(HEADERS)
+
 
 def get_html(url):
     try:
-        response = requests.get(
-            url, headers=HEADERS, timeout=25
-        )
+        response = session.get(url, timeout=25)
         response.raise_for_status()
         return response.text
     except requests.RequestException as error:
-        print(f"Request error: {url} - {error}")
+        print(f"[ERROR] {url}: {error}")
         return ""
 
 
-def find_channels():
+def read_old_playlist():
     channels = {}
+
+    if not os.path.exists(PLAYLIST_FILE):
+        print("[INFO] Old playlist not found.")
+        return channels
+
+    with open(PLAYLIST_FILE, "r", encoding="utf-8") as file:
+        lines = file.readlines()
+
+    current = None
+
+    for line in lines:
+        line = line.strip()
+
+        if line.startswith("#EXTINF:"):
+            match = re.search(r",(.+)$", line)
+            name = match.group(1).strip() if match else "Unknown"
+
+            logo_match = re.search(
+                r'tvg-logo="([^"]*)"', line
+            )
+
+            logo = logo_match.group(1) if logo_match else ""
+
+            current = {
+                "name": name,
+                "logo": logo,
+                "url": ""
+            }
+
+        elif line and not line.startswith("#") and current:
+            current["url"] = line
+            channels[current["name"].lower()] = current
+            current = None
+
+    return channels
+
+
+def find_channel_pages():
+    pages = {}
 
     for category in CATEGORIES:
         html = get_html(category)
+
         if not html:
             continue
 
@@ -46,54 +87,35 @@ def find_channels():
 
         for a in soup.select("a[href]"):
             link = urljoin(BASE_URL, a["href"])
+            name = a.get_text(" ", strip=True)
 
-            if "jagobd.com" not in link:
+            if not name or not link.startswith(BASE_URL):
                 continue
 
             if "/category/" in link:
                 continue
 
-            name = a.get_text(" ", strip=True)
+            pages[link] = {
+                "name": name,
+                "page_url": link
+            }
 
-            if name and link.startswith(BASE_URL):
-                channels[link] = {
-                    "name": name,
-                    "page_url": link
-                }
-
-    return list(channels.values())
+    return list(pages.values())
 
 
-def find_logo(soup):
-    for img in soup.select("img"):
-        logo = (
-            img.get("src")
-            or img.get("data-src")
-            or img.get("data-lazy-src")
-            or img.get("data-original")
-        )
-
-        if logo:
-            return urljoin(BASE_URL, logo)
-
-    return ""
-
-
-def find_stream(html):
+def extract_streams(html):
     html = html.replace("\\/", "/")
 
-    patterns = [
-        r'https?://[^\s"\'<>]+?\.m3u8(?:\?[^\s"\'<>]*)?',
-        r'https?://[^\s"\'<>]+?\.mpd(?:\?[^\s"\'<>]*)?'
-    ]
+    pattern = (
+        r'https?://static\.jagobd\.com\.bd/'
+        r'[^\s"\'<>]+?\.m3u8'
+        r'(?:\?[^\s"\'<>]*)?'
+    )
 
-    for pattern in patterns:
-        match = re.search(pattern, html, re.I)
-
-        if match:
-            return match.group(0).rstrip(");,")
-
-    return ""
+    return list(dict.fromkeys(
+        url.rstrip(");,")
+        for url in re.findall(pattern, html, re.I)
+    ))
 
 
 def process_channel(channel):
@@ -104,12 +126,9 @@ def process_channel(channel):
 
     soup = BeautifulSoup(html, "html.parser")
 
-    name = channel["name"]
-    logo = find_logo(soup)
+    streams = extract_streams(html)
 
-    stream = find_stream(html)
-
-    if not stream:
+    if not streams:
         iframe = soup.find("iframe", src=True)
 
         if iframe:
@@ -121,61 +140,81 @@ def process_channel(channel):
             iframe_html = get_html(iframe_url)
 
             if iframe_html:
-                stream = find_stream(iframe_html)
+                streams = extract_streams(iframe_html)
 
-    if not stream:
-        print("Stream not found:", name)
+    if not streams:
+        print("[NOT FOUND]", channel["name"])
         return None
 
-    print("Found:", name)
-
     return {
-        "name": name,
-        "logo": logo,
-        "url": stream
+        "name": channel["name"],
+        "logo": "",
+        "url": streams[0]
     }
 
 
-def clean(value):
-    return str(value).replace('"', "'").replace("\n", " ").strip()
-
-
 def main():
-    print("Searching JagoBD channels...")
+    print("Reading old playlist...")
 
-    channels = find_channels()
-    print("Total channels:", len(channels))
+    old_channels = read_old_playlist()
 
-    results = []
+    print("Old channels:", len(old_channels))
+
+    print("Searching JagoBD...")
+
+    pages = find_channel_pages()
+
+    print("Found channel pages:", len(pages))
+
+    updated = {}
 
     with ThreadPoolExecutor(max_workers=5) as executor:
         futures = [
             executor.submit(process_channel, channel)
-            for channel in channels
+            for channel in pages
         ]
 
         for future in as_completed(futures):
             try:
                 result = future.result()
 
-                if result:
-                    results.append(result)
+                if not result:
+                    continue
+
+                key = result["name"].lower()
+
+                if key in old_channels:
+                    old = old_channels[key]
+
+                    result["name"] = old["name"]
+                    result["logo"] = old["logo"]
+
+                updated[key] = result
 
             except Exception as error:
-                print("Error:", error)
+                print("[ERROR]", error)
 
-    if not results:
-        print("No streams found. Existing playlist preserved.")
+    # Keep old channels when no new stream was found.
+    for key, old in old_channels.items():
+        if key not in updated:
+            updated[key] = old
+            print("[KEEP OLD]", old["name"])
+
+    if not updated:
+        print("[ERROR] No channels available. Playlist unchanged.")
         return
 
-    results.sort(key=lambda item: item["name"].lower())
+    temp_file = PLAYLIST_FILE + ".tmp"
 
-    with open(PLAYLIST_FILE, "w", encoding="utf-8") as file:
+    with open(temp_file, "w", encoding="utf-8") as file:
         file.write("#EXTM3U\n")
 
-        for channel in results:
-            name = clean(channel["name"])
-            logo = clean(channel["logo"])
+        for channel in sorted(
+            updated.values(),
+            key=lambda x: x["name"].lower()
+        ):
+            name = channel["name"].replace('"', "'")
+            logo = channel["logo"].replace('"', "%22")
             stream = channel["url"]
 
             file.write(
@@ -186,8 +225,14 @@ def main():
 
             file.write(stream + "\n")
 
-    print("Playlist updated successfully!")
-    print("Total updated channels:", len(results))
+    os.replace(temp_file, PLAYLIST_FILE)
+
+    print("--------------------------------")
+    print("Playlist update completed!")
+    print("Total channels:", len(updated))
+    print("Group Title:", GROUP_TITLE)
+    print("Output:", PLAYLIST_FILE)
+    print("--------------------------------")
 
 
 if __name__ == "__main__":
